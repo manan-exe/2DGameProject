@@ -1,0 +1,42 @@
+[Ll]ibrary/
+[Ll]ogs/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild*/
+[Bb]uilds*/
+[Tt]ests/Players/
+UserSettings/
+MemoryCaptures/
+Recordings/
+SysInfo.txt
+
+# Crash Reports
+*.stacktrace
+
+# Unity-generated VS/CS project files
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.unityproj
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Rider
+.idea/
+*.sln.iml
+
+# Unity cache stuff
+*.unitypackage
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vs/

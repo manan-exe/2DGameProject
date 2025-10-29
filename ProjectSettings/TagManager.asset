@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Ice
+  - ArrowDespawn
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - groundMask
+  - Door
+  - template
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Background
+    uniqueID: 2271996791
+    locked: 0
+  - name: template
+    uniqueID: 2845678053
+    locked: 0
+  - name: Door
+    uniqueID: 2680632853
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: groundMask
+    uniqueID: 3508316215
+    locked: 0
+  - name: UI
+    uniqueID: 2892788375
+    locked: 0
